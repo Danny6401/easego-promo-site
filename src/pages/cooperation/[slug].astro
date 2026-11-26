@@ -152,6 +152,13 @@ const structuredData = buildHomestaySchema({
 								loading="lazy"
 							/>
 						</a>
+						<a href={links.expedia} aria-label="Expedia" hidden={!hasUsableLink(links.expedia)}>
+							<img
+								src={externalIconUrls.expedia}
+								alt=""
+								loading="lazy"
+							/>
+						</a>
 						<a href={links.trip} aria-label="Trip.com" hidden={!hasUsableLink(links.trip)}>
 							<img
 								src={externalIconUrls.trip}

@@ -251,7 +251,7 @@ wrangler r2 object put easego-assets/homestays/taitung-cape-morning/detail.json 
 | `bookingRows` | 是 | 「訂房資訊」左側表格，例如入住時間、退房時間、付款方式、聯絡方式。可維持原本陣列格式；若要自訂區塊標題，可改成物件並加入 `title` 與 `rows`。 |
 | `bookingNotices` | 是 | 「訂房資訊」右側注意事項清單。超過 4 筆時頁面會收合。 |
 | `contact` | 是 | 聯絡資訊，包含 `phone`、`line`、`email`。 |
-| `links` | 是 | 側邊浮動按鈕的連結，包含 `reserve`、`booking`、`agoda`、`eztravel`、`website`、`facebook`、`instagram`、`line`。填空字串或 `#` 時不顯示該按鈕或圖示；`reserve` 控制 Reserve 按鈕，要連到頁面訂房區塊可填 `#booking`，要連外部訂房頁就填完整 URL。 |
+| `links` | 是 | 側邊浮動按鈕的連結，包含 `reserve`、`booking`、`agoda`、`eztravel`、`trip`、`expedia`、`website`、`facebook`、`instagram`、`line`。未填、空白字串或 `#` 時不顯示該按鈕或圖示；`expedia` 填入該民宿的 Expedia 訂房 URL 即可顯示；`reserve` 控制 Reserve 按鈕，要連到頁面訂房區塊可填 `#booking`，要連外部訂房頁就填完整 URL。 |
 | `slides` | 是 | 詳細頁最上方 hero 輪播文字。`image` 可填 asset key，實際圖片由 `images.json.slides` 覆蓋。 |
 | `news` | 是 | 「最新消息」卡片資料。`date` 用 `YYYY-MM-DD`，`displayDate` 是畫面顯示文字。 |
 | `rooms` | 是 | 「客房介紹」房型資料。每筆包含 `name`、`price`、`images`、`description`。可維持原本陣列格式；若要自訂區塊標題，可改成物件並加入 `title` 與 `items`。實際房型圖片由 `images.json.rooms` 覆蓋。 |

@@ -1,5 +1,5 @@
 {
-  "featuredSlug": ["peach-holiday-manoranor", "jiufen-light-travel", "siban-bnb", "brookview-ecological-fram", "flower-duke-duck", "happyland-bnb"],
+  "featuredSlug": ["peach-holiday-manoranor", "jiufen-light-travel", "siban-bnb", "brookview-ecological-fram", "flower-duke-duck", "happyland-bnb","kinmen-alice-home"],
   "regions": [
     {
       "id": "north",
@@ -29,7 +29,7 @@
       "id": "islands",
       "label": "離島",
       "description": "澎湖、金門、馬祖、綠島與蘭嶼的合作住宿。",
-      "homestaySlugs": []
+      "homestaySlugs": ["kinmen-alice-home"]
     },
     {
       "id": "overseas",

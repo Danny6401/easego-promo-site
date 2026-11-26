@@ -36,7 +36,7 @@ export const homeContent = {
     islands: "islands",
     overseas: "overseas",
   },
-  featuredPartnerSlugs: ["peach-holiday-manoranor", "jiufen-light-travel", "siban-bnb", "brookview-ecological-fram", "flower-duke-duck", "happyland-bnb"],
+  featuredPartnerSlugs: ["peach-holiday-manoranor", "jiufen-light-travel", "siban-bnb", "brookview-ecological-fram", "flower-duke-duck", "happyland-bnb","kinmen-alice-home"],
   caseItems: [
     {
       slug: "peach-holiday-manoranor",
